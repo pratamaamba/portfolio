@@ -48,52 +48,52 @@
     "projects/log-monitor": {
       "title": "Log Monitor",
       "intro": "A local summary of the failures worth reading.",
-      "body": "The monitor groups new log lines by severity and component. It works with exported files and keeps the timestamp from the input. No background daemon, account or collection service is required.\n\n[Source and usage](https://github.com/boengamba/log-monitor)\n\n[All projects](/projects/)"
+      "body": "The monitor groups new log lines by severity and component. It works with exported files and keeps the timestamp from the input. No background daemon, account or collection service is required.\n\n[Source and usage](https://github.com/pratamaamba/log-monitor)\n\n[All projects](/projects/)"
     },
     "projects/storage-benchmark": {
       "title": "Storage Benchmark",
       "intro": "A small record of what the disk actually did.",
-      "body": "The runner writes bounded blocks into an expendable scratch directory, then reports separate wall times for the flush and the read. I use it to review methodology when someone shows me a single bandwidth figure.\n\n[Source and usage](https://github.com/boengamba/storage-benchmark)\n\n[All projects](/projects/)"
+      "body": "The runner writes bounded blocks into an expendable scratch directory, then reports separate wall times for the flush and the read. I use it to review methodology when someone shows me a single bandwidth figure.\n\n[Source and usage](https://github.com/pratamaamba/storage-benchmark)\n\n[All projects](/projects/)"
     },
     "projects/tiny-proxy": {
       "title": "Tiny Proxy",
       "intro": "A loopback fixture for HTTP client tests.",
-      "body": "I needed a predictable way to replay a local fixture response without standing up production infrastructure. The fixture upstream is constrained to loopback and the client always gets a bounded response.\n\n[Source and usage](https://github.com/boengamba/tiny-proxy)\n\n[All projects](/projects/)"
+      "body": "I needed a predictable way to replay a local fixture response without standing up production infrastructure. The fixture upstream is constrained to loopback and the client always gets a bounded response.\n\n[Source and usage](https://github.com/pratamaamba/tiny-proxy)\n\n[All projects](/projects/)"
     },
     "projects/film-journal": {
       "title": "Film Journal",
       "intro": "Contact notes with the frame order intact.",
-      "body": "This is a CSV notebook and formatter for rolls, stock and editing notes. I use the output as a contact-sheet index before posting a gallery.\n\n[Source and usage](https://github.com/boengamba/film-journal)\n\n[All projects](/projects/)"
+      "body": "This is a CSV notebook and formatter for rolls, stock and editing notes. I use the output as a contact-sheet index before posting a gallery.\n\n[Source and usage](https://github.com/pratamaamba/film-journal)\n\n[All projects](/projects/)"
     },
     "projects/homelab": {
       "title": "Homelab",
       "intro": "A short inventory beside the recovery plan.",
-      "body": "An inventory reader groups devices by role and calls out missing maintenance notes. The sample includes documentation-only addresses and the restore checklist I use for test services.\n\n[Source and usage](https://github.com/boengamba/homelab)\n\n[All projects](/projects/)"
+      "body": "An inventory reader groups devices by role and calls out missing maintenance notes. The sample includes documentation-only addresses and the restore checklist I use for test services.\n\n[Source and usage](https://github.com/pratamaamba/homelab)\n\n[All projects](/projects/)"
     },
     "projects/dotfiles": {
       "title": "Dotfiles",
       "intro": "Shell and editor settings that travel well.",
-      "body": "My local defaults for a terminal I may only be using for an hour. A small status helper reads the current directory and reports its repository state without making network requests.\n\n[Source and usage](https://github.com/boengamba/dotfiles)\n\n[All projects](/projects/)"
+      "body": "My local defaults for a terminal I may only be using for an hour. A small status helper reads the current directory and reports its repository state without making network requests.\n\n[Source and usage](https://github.com/pratamaamba/dotfiles)\n\n[All projects](/projects/)"
     },
     "projects/frame-notes": {
       "title": "Frame Notes",
       "intro": "A tiny index for sleeves, frames and contact sheets.",
-      "body": "I keep the physical sleeve reference separate from the scan date and the reason a frame belongs in a particular sequence. The formatter preserves frame order and leaves interpretation in the note.\n\n[Source and usage](https://github.com/boengamba/frame-notes)\n\n[All projects](/projects/)"
+      "body": "I keep the physical sleeve reference separate from the scan date and the reason a frame belongs in a particular sequence. The formatter preserves frame order and leaves interpretation in the note.\n\n[Source and usage](https://github.com/pratamaamba/frame-notes)\n\n[All projects](/projects/)"
     },
     "projects/receipt-check": {
       "title": "Receipt Check",
       "intro": "A read-only SHA-256 manifest checker.",
-      "body": "A transfer receipt can show that files match a recorded manifest. It cannot prove who created them or when. This local helper keeps that boundary visible while checking an archive copy.\n\n[Source and usage](https://github.com/boengamba/receipt-check)\n\n[All projects](/projects/)"
+      "body": "A transfer receipt can show that files match a recorded manifest. It cannot prove who created them or when. This local helper keeps that boundary visible while checking an archive copy.\n\n[Source and usage](https://github.com/pratamaamba/receipt-check)\n\n[All projects](/projects/)"
     },
     "projects/latency-sampler": {
       "title": "Latency Sampler",
       "intro": "A compact summary for small response-time runs.",
-      "body": "The report keeps failed requests in the total and separates them from completed samples. I use it for fixture runs where a single average would flatten the useful detail.\n\n[Source and usage](https://github.com/boengamba/latency-sampler)\n\n[All projects](/projects/)"
+      "body": "The report keeps failed requests in the total and separates them from completed samples. I use it for fixture runs where a single average would flatten the useful detail.\n\n[Source and usage](https://github.com/pratamaamba/latency-sampler)\n\n[All projects](/projects/)"
     },
     "projects/restore-board": {
       "title": "Restore Board",
       "intro": "A checklist report for an expendable recovery drill.",
-      "body": "A scheduled restore is not a completed restore. The board keeps pass, hold and skipped work visible so the next operator knows what remains.\n\n[Source and usage](https://github.com/boengamba/restore-board)\n\n[All projects](/projects/)"
+      "body": "A scheduled restore is not a completed restore. The board keeps pass, hold and skipped work visible so the next operator knows what remains.\n\n[Source and usage](https://github.com/pratamaamba/restore-board)\n\n[All projects](/projects/)"
     },
     "writing": {
       "title": "Writing",
@@ -113,7 +113,7 @@
     "contact": {
       "title": "Contact",
       "intro": "Bandung, Indonesia",
-      "body": "I keep my public work under [boengamba](https://github.com/boengamba). I use amba@pantai.example for examples in slides and documentation."
+      "body": "I keep my public work under [pratamaamba](https://github.com/pratamaamba). I use amba@pantai.example for examples in slides and documentation."
     }
   }
 }
