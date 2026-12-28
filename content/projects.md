@@ -14,3 +14,11 @@ Contact notes with the frame order intact.
 A short inventory beside the recovery plan.
 ## [Dotfiles](/projects/dotfiles/)
 Shell and editor settings that travel well.
+## [Frame Notes](/projects/frame-notes/)
+A tiny index for sleeves, frames and contact sheets.
+## [Receipt Check](/projects/receipt-check/)
+A read-only SHA-256 manifest checker.
+## [Latency Sampler](/projects/latency-sampler/)
+A compact summary for small response-time runs.
+## [Restore Board](/projects/restore-board/)
+A checklist report for an expendable recovery drill.
