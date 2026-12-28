@@ -114,6 +114,16 @@
       "title": "Contact",
       "intro": "Bandung, Indonesia",
       "body": "I keep my public work under [pratamaamba](https://github.com/pratamaamba). I use amba@pantai.example for examples in slides and documentation."
+    },
+    "projects/roll-indexer": {
+      "title": "Roll Indexer",
+      "intro": "A local catalog for contact sheets and sleeve references.",
+      "body": "Roll Indexer keeps frame order, sleeve labels and captions in one small table so a paper index can be checked against a scan.\n\n[Source and usage](https://github.com/pratamaamba/roll-indexer)\n\n[All projects](/projects/)"
+    },
+    "projects/run-window": {
+      "title": "Run Window",
+      "intro": "A timestamp helper for comparing local event records.",
+      "body": "Run Window converts a recorded UTC completion time to a named timezone and keeps the receipt identifier beside it.\n\n[Source and usage](https://github.com/pratamaamba/run-window)\n\n[All projects](/projects/)"
     }
   }
 }
